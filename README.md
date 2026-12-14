@@ -1,5 +1,12 @@
-# hoop-potato
+# Game Night
 
-**Play Pass or Pop:** [Open the live game](https://pass-or-pop.onrender.com/)
+**[Play Game Night](https://game-night-lim2.onrender.com/)**
 
-Hoop Potato - live multiplayer NBA hot-potato party game (2-8 players, browser, room codes)
+Host a room, copy the invite, and switch games without asking your friends to rejoin. Play Pass or Pop, Family Feud, Codenames, or Jeopardy. Codenames needs 4–8 players; the other games support 2–8. Family Feud, Codenames, and Jeopardy are unofficial versions with original game content.
+
+The first visit after the server has been idle may take a minute. Rooms and scores are temporary.
+
+## Earlier versions
+
+- [Pass or Pop (standalone)](https://pass-or-pop.onrender.com/): the original standalone sports trivia game.
+- [Hoop Potato (original GitHub Pages edition)](https://aadi-shah26.github.io/hoop-potato/): the earlier NBA party game.
