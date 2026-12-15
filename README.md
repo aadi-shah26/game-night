@@ -9,4 +9,4 @@ The first visit after the server has been idle may take a minute. Rooms and scor
 ## Earlier versions
 
 - [Pass or Pop (standalone)](https://pass-or-pop.onrender.com/): the original standalone sports trivia game.
-- [Hoop Potato (original GitHub Pages edition)](https://aadi-shah26.github.io/hoop-potato/): the earlier NBA party game.
+- [Hoop Potato (original GitHub Pages edition)](https://aadi-shah26.github.io/game-night/): the earlier NBA party game.
